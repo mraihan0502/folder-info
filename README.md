@@ -11,5 +11,4 @@ node folder-info.js src
 
 ## Project URL
 
-[https://roadmap.sh/packs/build-cli-apps-with-nodejs/nodejs-folder-info
-](https://roadmap.sh/projects/nodejs-folder-info)
+https://roadmap.sh/projects/nodejs-folder-info
